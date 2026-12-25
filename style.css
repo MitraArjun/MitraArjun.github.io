@@ -238,50 +238,53 @@ a:hover {
   border-radius: 4px;
 }
 
-/* === Publications List === */
-.pub-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
+/* === Publications List (Grouped by Year & Tabulated) === */
+.pub-year-group {
+  margin-bottom: 40px;
 }
 
-.pub-item {
-  display: grid;
-  grid-template-columns: 72px 1fr;
-  gap: 20px;
-  padding: 22px 0;
+.pub-year-group:last-child {
+  margin-bottom: 0;
+}
+
+.pub-year-heading {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--accent);
+  padding-bottom: 10px;
   border-bottom: 1px solid var(--border);
-  align-items: baseline;
+  margin-bottom: 4px;
+  letter-spacing: 0.03em;
 }
 
-.pub-item:first-child {
-  padding-top: 8px;
+.pub-entries {
+  padding-left: 24px;
 }
 
-.pub-item:last-child {
+.pub-entry {
+  display: grid;
+  grid-template-columns: 1fr 110px;
+  gap: 24px;
+  align-items: start;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(30, 47, 74, 0.55);
+}
+
+.pub-entry:last-child {
   border-bottom: none;
 }
 
-.pub-year {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--accent);
-  letter-spacing: 0.04em;
-  opacity: 0.85;
-}
-
 .pub-title {
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   font-weight: 500;
   color: var(--text-main);
-  line-height: 1.4;
+  line-height: 1.45;
   margin-bottom: 6px;
 }
 
 .pub-authors {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   color: var(--text-muted);
   margin-bottom: 2px;
 }
@@ -295,25 +298,25 @@ a:hover {
   font-size: 0.88rem;
   color: var(--text-muted);
   opacity: 0.85;
-  margin-bottom: 12px;
 }
 
-.pub-links {
+.pub-action {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  justify-content: flex-end;
+  padding-top: 2px;
 }
 
 .mini-pill {
   display: inline-block;
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   font-weight: 500;
-  padding: 4px 11px;
+  padding: 5px 12px;
   border-radius: 5px;
   border: 1px solid var(--border);
   color: var(--accent);
   background-color: var(--surface);
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .mini-pill:hover {
