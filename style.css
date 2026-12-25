@@ -127,6 +127,26 @@ a:hover {
   background-color: var(--surface);
 }
 
+/* === Minimalist Link & Photo Refinements === */
+.bio a,
+.section p a {
+  color: var(--text-main);
+  text-decoration: underline;
+  text-decoration-color: rgba(125, 211, 252, 0.45);
+  text-underline-offset: 4px;
+}
+
+.bio a:hover,
+.section p a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+  opacity: 1;
+}
+
+.hero-photo img {
+  object-position: center top;
+}
+
 /* === Pills & Buttons === */
 .social-pills {
   display: flex;
